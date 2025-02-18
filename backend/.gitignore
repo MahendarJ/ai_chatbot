@@ -1,0 +1,27 @@
+# Virtual Environment
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# SQLite Database
+db.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Django Migrations (Optional)
+*/migrations/*.py
+!*/migrations/__init__.py
+
+# Media and Static (Optional)
+media/
+staticfiles/
+
+# Secrets
+.env
+*.pem
